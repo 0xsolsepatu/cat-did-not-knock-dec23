@@ -1,8 +1,8 @@
 # The Cat Clearly Did Not Knock Over That Mug
 
-![make.fun](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22.svg)
-![rank](https://make.fun/badge/0xsolsepatu/cat-did-not-knock-dec23/rank.svg)
-![reward](https://make.fun/badge/0xsolsepatu/cat-did-not-knock-dec23/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+[![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/0xsolsepatu/cat-did-not-knock-dec23/rank.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
+[![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/0xsolsepatu/cat-did-not-knock-dec23/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
 
 Bounty: https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22
 
